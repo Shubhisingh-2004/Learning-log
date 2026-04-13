@@ -1,4 +1,4 @@
-# Day X - Classes & Objects in JavaScript
+# Classes & Objects in JavaScript
 
 ## 📌 What I Learned
 - What are classes and objects in JavaScript
